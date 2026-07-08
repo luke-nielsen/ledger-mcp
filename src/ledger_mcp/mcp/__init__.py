@@ -1,0 +1,5 @@
+"""Model Context Protocol server exposing deterministic ledger tools."""
+
+from .server import build_server, run_stdio
+
+__all__ = ["build_server", "run_stdio"]

@@ -1,0 +1,17 @@
+date,entry_type,category,description,source,amount,currency,balance
+2026-04-01,charge,Rent,Monthly rent,Property,1450.00,USD,1450.00
+2026-04-01,charge,Trash Removal Fee,Trash service,Property,18.00,USD,1468.00
+2026-04-01,charge,Utility Billing Fee,Utility admin,Property,4.15,USD,1472.15
+2026-04-02,credit,Concession,Move-in concession,Property,150.00,USD,1322.15
+2026-04-05,payment,eCheck,Rent payment,You,1322.15,USD,0.00
+2026-05-01,charge,Rent,Monthly rent,Property,1450.00,USD,1450.00
+2026-05-01,charge,Trash Removal Fee,Trash service,Property,18.00,USD,1468.00
+2026-05-01,charge,Submetering Reimbursement,Water usage,Property,22.40,USD,1490.40
+2026-05-01,charge,Utility Billing Fee,Utility admin,Property,4.15,USD,1494.55
+2026-05-04,payment,eCheck,Rent payment,You,1494.55,USD,0.00
+2026-06-01,charge,Rent,Monthly rent,Property,1450.00,USD,1450.00
+2026-06-01,charge,Trash Removal Fee,Trash service,Property,18.00,USD,1468.00
+2026-06-01,charge,Submetering Reimbursement,Water usage,Property,19.75,USD,1487.75
+2026-06-01,charge,Late Fee,Late payment,Property,50.00,USD,1537.75
+2026-06-03,refund,Refund,Overpayment refund,Property,12.00,USD,1525.75
+2026-06-06,payment,eCheck,Rent payment,You,1525.75,USD,0.00
